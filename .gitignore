@@ -1,0 +1,49 @@
+# ==========================================
+# Data and Large Files (Block CSVs and Data)
+# ==========================================
+# Block all CSV files anywhere in the project
+*.csv
+
+# Block other common large dataset formats
+*.parquet
+*.tsv
+*.xlsx
+*.xls
+*.jsonl
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+
+# Block specific local data directories entirely
+data/
+datasets/
+raw_data/
+
+# ==========================================
+# Vector Databases & Embeddings
+# ==========================================
+# Ignore local database storage (e.g., ChromaDB, FAISS indices)
+.chroma/
+chroma_db/
+faiss_index/
+*.index
+
+# ==========================================
+# Python & Environment Artifacts
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.env
+
+# ==========================================
+# IDEs and OS junk
+# ==========================================
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
+.idea/
